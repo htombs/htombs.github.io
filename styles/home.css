@@ -37,14 +37,14 @@
 }
 
 .personal_info li {
-    border-bottom: 3px solid orange;
+    border-bottom: 3px solid var(--underline);
     cursor: pointer;
     transition: all 0.3s ease;
     transform: scale(1);
 }
 
 .personal_info li:hover {
-    border-bottom-color: rgb(119, 211, 247);
+    border-bottom-color: var(--heading);
     transform: scale(1.05);
 }
 

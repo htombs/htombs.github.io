@@ -59,9 +59,9 @@
     font-size: 12px;
     text-transform: uppercase;
     letter-spacing: 0.14em;
-    color: rgb(119, 211, 247);
+    color: var(--heading);
     opacity: 0.7;
-    border-bottom: 1px solid rgba(119, 211, 247, 0.2);
+    border-bottom: 1px solid var(--section-line);
     padding-bottom: 0.5rem;
     margin-bottom: 1.25rem;
     padding: 0 1.5rem;
@@ -91,7 +91,11 @@
     transform: translateY(-3px);
     border-color: rgb(119, 211, 247);
 }
-.tech-card:visited { color: unset; }
+
+.tech-card, .tech-card:visited, .prof-card, .prof-card:visited {
+    color: white;
+}
+
 .tech-icon {
     background:rgba(29,158,117,0.2);
     width: 36px;
@@ -102,11 +106,13 @@
     justify-content: center;
     font-size: 18px;
 }
+
 .tech-name {
     font-size: 14px;
     font-weight: 700;
     color: white;
 }
+
 .tech-badge {
     display: inline-block;
     font-size: 10px;
@@ -117,11 +123,25 @@
     border-radius: 20px;
     width: fit-content;
 }
-.badge-lang    { background: rgba(55, 138, 221, 0.25); color: #77d3f7; }
-.badge-front   { background: rgba(29, 158, 117, 0.25); color: #5dcaa5; }
-.badge-back    { background: rgba(186, 117, 23, 0.25); color: #ef9f27; }
-.badge-quality { background: rgba(99, 153, 34, 0.25);  color: #97c459; }
-.badge-tool    { background: rgba(212, 83, 126, 0.25); color: #ed93b1; }
+
+.badge-lang { 
+    background: rgba(55, 138, 221, 0.25); color: #77d3f7; 
+}
+
+.badge-front { 
+    background: rgba(29, 158, 117, 0.25); color: #5dcaa5; 
+}
+
+.badge-back { 
+    background: rgba(186, 117, 23, 0.25); color: #ef9f27; }
+
+.badge-quality { 
+    background: rgba(99, 153, 34, 0.25);  color: #97c459; 
+}
+
+.badge-tool { 
+    background: rgba(212, 83, 126, 0.25); color: #ed93b1; 
+}
 
 .prof-grid {
     display: grid;
@@ -132,6 +152,7 @@
     max-width: 960px;
     margin: 0 auto;
 }
+
 .prof-card {
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
     border-radius: 16px;
@@ -144,10 +165,12 @@
     transition: transform 0.2s ease, border-color 0.2s ease;
     border: 1px solid transparent;
 }
+
 .prof-card:hover {
     transform: translateY(-3px);
     border-color: orange;
 }
+
 .prof-icon {
     background:rgba(55,138,221,0.2);
     width: 40px;
@@ -159,11 +182,13 @@
     font-size: 18px;
     flex-shrink: 0;
 }
+
 .prof-name {
     font-size: 14px;
     font-weight: 700;
     color: white;
 }
+
 .prof-sub {
     font-size: 11px;
     color: rgba(255, 255, 255, 0.5);

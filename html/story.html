@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Harry Tombs: Story</title>
     <link rel="icon" type="image/x-icon" href="/media/favicon.png">
+    <script>
+        document.documentElement.dataset.theme =
+            localStorage.getItem('theme') || 'dark';
+    </script>
     <link rel="stylesheet" href="../styles/base.css" media="screen" type="text/css"/>
     <link rel="stylesheet" href="../styles/layout.css" media="screen" type="text/css"/>
     <link rel="stylesheet" href="../styles/content.css" media="screen" type="text/css">
@@ -13,6 +17,9 @@
 </head>
 <body>
     <header>
+        <button id="theme-toggle" class="theme-switch" type="button" role="switch" aria-checked="true" aria-label="Dark mode">
+            <span class="theme-switch__knob"></span>
+        </button> 
         <nav>
             <ul class="nav_bar">
                 <li><a href="../index.html">Home</a></li>
@@ -131,6 +138,7 @@
             <a href="https://github.com/htombs"><i class="fa-brands fa-github"></i><title>Github</title></a>  
         </div>
     </footer>
-    <script src="../scripts/menu.js"></script>
+    <script src="/scripts/theme.js"></script>
+    <script src="/scripts/menu.js"></script>
 </body>
 </html>

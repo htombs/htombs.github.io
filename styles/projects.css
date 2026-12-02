@@ -1,3 +1,23 @@
+/* Cards stay dark in both themes */
+
+.project-summary,
+.project_button,
+.button_info {
+    --text: white;
+    --heading: rgb(119, 211, 247);
+    --link-visited: rgb(10, 176, 241);
+}
+
+.project-summary,
+.project-section p,
+.project-hero,
+.learning-grid {
+    --text: white;
+    --heading: rgb(119, 211, 247);
+    --link-visited: rgb(10, 176, 241);
+    color: white;
+}
+
 .project-summary {
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);    border-radius: 20px;
     padding: 1.5rem 2rem;

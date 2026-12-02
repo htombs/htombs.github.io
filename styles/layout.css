@@ -4,7 +4,7 @@ header {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    border-bottom: 3px solid orange;
+    border-bottom: 3px solid var(--underline);
     padding: 23.5px;
 }
 
@@ -17,7 +17,7 @@ nav {
 .nav_bar {
     display: flex;
     flex-direction: row;
-    outline: solid 1px rgb(46, 46, 46);
+    outline: solid 1px var(--nav-outline);
     border-radius: 10em;
     cursor: pointer; 
     padding-inline-start: 0px;
@@ -25,7 +25,7 @@ nav {
 }
 
 .nav_bar .current {
-    background-color: rgb(44, 40, 40);
+    background-color: var(--nav-current-bg);
 }
 
 .nav_bar li {
@@ -37,7 +37,7 @@ nav {
 .nav_bar li a {
     display: flex;
     justify-content: space-between;
-    color: rgb(119, 211, 247);
+    color: var(--heading);
     text-decoration: none;
 }
 
@@ -59,7 +59,7 @@ nav {
 .hamburger_icon div {
     width: 35px;
     height: 5.5px;
-    background-color: rgb(119, 211, 247);
+    background-color: var(--heading);
     margin: 3.5px 0;
     transition: 0.4s;
     border-radius: 20px;
@@ -102,7 +102,7 @@ nav {
 }
  
 .mobile_menu ul {
-    color: rgb(119, 211, 247);
+    color: var(--heading);
     list-style: none;
     height: 100%;
     display: flex;
@@ -111,17 +111,17 @@ nav {
   }
  
 .mobile_menu li {
-    color: rgb(119, 211, 247);
+    color: var(--heading);
     font-size: 30px;
     padding: 5px;
     margin-left: 10px;
     list-style: none;
     border-radius: 10em;
-    text-decoration: underline 2.5px solid orange;
+    text-decoration: underline 2.5px solid var(--underline);
   }
  
 .mobile_menu li a {
-    color: rgb(119, 211, 247);
+    color: var(--heading);
     text-decoration: none;
 }
  
@@ -148,6 +148,12 @@ nav {
     }
     .mobile_menu {
         transition: 0.4s;;
+    }
+    header nav:first-child { 
+        justify-content: flex-end;
+    }
+    .theme-switch {
+        top: 3rem;;
     }
 }
  
@@ -179,16 +185,16 @@ nav {
 }
 
 .breadcrumb li a {
-    color: rgb(119, 211, 247);
+    color: var(--heading);
     text-decoration: none;
 }
 
 .breadcrumb li :hover {
-    color: white;
+    color: var(--hover-text);
 }
 
 .breadcrumb li+li ::before {
-    color: rgb(10, 176, 241);
+    color: var(--link-visited);
     font-size: 20px;
     content: ">";
     padding-right: 1em;
@@ -198,11 +204,11 @@ nav {
     display: flex;
     justify-content: center;
     gap: 2em;
-    border-top: solid 3px orange;
+    border-top: solid 3px var(--underline);
     padding: 2em;
 }
 
 .footer a {
-    color: rgb(10, 176, 241);
+    color: var(--link-visited);
     font-size: xx-large;
 }

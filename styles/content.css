@@ -3,6 +3,8 @@
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);    border-radius: 20px;
     padding: 1.5rem 2rem;
     margin-bottom: 2rem;
+    color: #fff;
+
 }
 .project-summary p {
     margin: 0;
@@ -32,6 +34,10 @@
 
 .project-section {
     margin-bottom: 2rem;
+    
+}
+.project-section p {
+    color: #fff;
 }
 
 .project-section h3 {
@@ -198,8 +204,7 @@
     position: relative;
     font-size: 1rem;
     line-height: 1.5;
-    border-bottom: 1px solid #f0f0f0;
-}
+    border-bottom: 1px solid var(--divider);}
 
 .feature-list li:last-child { 
     border-bottom: none; 
@@ -254,8 +259,7 @@
     padding: 0.6rem 0 0.6rem 2.5rem;
     position: relative;
     font-size: 0.95rem;
-    border-bottom: 1px solid #f0f0f0;
-}
+    border-bottom: 1px solid var(--divider);}
 
 .timeline li:last-child { 
     border-bottom: none; 
