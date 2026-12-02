@@ -93,6 +93,7 @@
 }
 .tech-card:visited { color: unset; }
 .tech-icon {
+    background:rgba(29,158,117,0.2);
     width: 36px;
     height: 36px;
     border-radius: 10px;
@@ -148,6 +149,7 @@
     border-color: orange;
 }
 .prof-icon {
+    background:rgba(55,138,221,0.2);
     width: 40px;
     height: 40px;
     border-radius: 50%;
