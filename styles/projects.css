@@ -30,6 +30,8 @@
     font-weight: bold;
     padding: 10px;
     text-decoration: none;
+    cursor: pointer;
+
 }
 
 .project_button:hover, .button_info:hover {

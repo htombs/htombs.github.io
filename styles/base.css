@@ -72,3 +72,9 @@ a:visited {
     font-weight: bold;
     padding: 2px;
 } */
+
+.page-wrap {
+    padding: 0 1.5rem;
+    max-width: 960px;
+    margin: 0 auto;
+}

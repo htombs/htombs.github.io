@@ -1,40 +1,4 @@
 /* -- Employment history page styles -- */
-/* 
-.job_company {
-    display: flex;
-    justify-content: center;
-    font-size: 28px;
-    margin-bottom: 0.5px;
-}
-
-.job_title {
-    display: flex;
-    font-size: 22px;
-    text-decoration: underline;
-    margin-top: 0.5px;
-    margin-bottom: 0.5px;
-}
-
-.job_roles_list {
-    display: flex;
-    flex-direction: column;
-    padding-inline-start: 15px;
-    text-align: start;
-    font-size: 16px;
-    margin-top: 0.5px;
-
-}
-
-.job_roles li {
-    display: flex;
-    justify-content: flex-start;
-} */
-
-/* .job_date {
-    color:rgb(119, 211, 247);
-    text-decoration: underline 2.5px solid orange;
-    font-size: 16px;
-} */
 
 .emp-hero {
     background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
